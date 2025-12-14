@@ -1,10 +1,3 @@
-//
-//  CoinStrikeTests.swift
-//  CoinStrikeTests
-//
-//  Created by Артём Коротков on 13.12.2025.
-//
-
 import XCTest
 @testable import CoinStrike
 

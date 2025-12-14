@@ -1,10 +1,3 @@
-//
-//  CoinStrikeUITests.swift
-//  CoinStrikeUITests
-//
-//  Created by Артём Коротков on 13.12.2025.
-//
-
 import XCTest
 
 final class CoinStrikeUITests: XCTestCase {
