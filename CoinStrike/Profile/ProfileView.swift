@@ -9,6 +9,7 @@ struct ProfileView: View {
     @State private var playerNameInput = ""
     @State private var profileImageData: Data?
     @State private var showingImagePicker = false
+    
     var body: some View {
         ZStack {
             ZStack(alignment: .top) {
